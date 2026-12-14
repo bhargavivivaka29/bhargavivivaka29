@@ -1,16 +1,28 @@
-## Hi there 👋
+# Bhargavi Vivaka
 
-<!--
-**bhargavivivaka29/bhargavivivaka29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst | Python | SQL | Power BI | Web Development**
 
-Here are some ideas to get you started:
+## About Me
+Hello! I'm Bhargavi, a final-year Computer Science and Engineering student specializing in Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about Python programming, SQL, Data Analytics, and Web Development. I enjoy solving problems, learning new technologies, and building practical projects.
+
+## Tech Stack
+- **Programming:** Python, C, Java
+- **Data Analytics:** SQL, Excel, Power BI
+- **Web Development:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub
+
+## GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhargavivivaka29&show_icons=true&theme=radical)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bhargavivivaka29&theme=radical)
+
+## Featured Projects
+- [StudentSphere](https://github.com/bhargavivivaka29/StudentSphere) – Multilingual student platform for learning, productivity, exam preparation, and career development.
+- [Python-Programming](https://github.com/bhargavivivaka29/Python-Programming) – Python programming fundamentals and practical examples.
+- [Smart Digital Safety Advisor](https://github.com/bhargavivivaka29/smart-digital-safety-advisor) – Rule-based application that identifies common digital risks and provides safety recommendations.
+
+## Connect With Me
+- **LinkedIn:** https://www.linkedin.com/in/bhargavivivaka29/
+- **Email:** bhargavivivaka25@gmail.com
